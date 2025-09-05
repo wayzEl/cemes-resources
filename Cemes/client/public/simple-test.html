@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Simple React Test</title>
+</head>
+<body>
+    <h1>CEMES React App Test</h1>
+    <div id="root">If you see this text, React hasn't loaded</div>
+    
+    <h2>Test Results:</h2>
+    <div id="test-results"></div>
+    
+    <script>
+        const results = document.getElementById('test-results');
+        
+        // Test 1: Basic page load
+        results.innerHTML += '<p>✅ Page loaded</p>';
+        
+        // Test 2: Load React app
+        const script = document.createElement('script');
+        script.type = 'module';
+        script.src = '/assets/index-CGMYRNFt.js';
+        
+        script.onload = () => {
+            results.innerHTML += '<p>✅ React script loaded</p>';
+            
+            // Check if React rendered
+            setTimeout(() => {
+                const rootContent = document.getElementById('root').innerHTML;
+                if (rootContent !== 'If you see this text, React hasn\'t loaded') {
+                    results.innerHTML += '<p>✅ React is rendering content</p>';
+                } else {
+                    results.innerHTML += '<p>❌ React failed to render</p>';
+                }
+            }, 2000);
+        };
+        
+        script.onerror = (e) => {
+            results.innerHTML += '<p>❌ Failed to load React script</p>';
+        };
+        
+        // Capture console errors
+        window.addEventListener('error', (e) => {
+            results.innerHTML += `<p>❌ JavaScript Error: ${e.message} at ${e.filename}:${e.lineno}</p>`;
+        });
+        
+        window.addEventListener('unhandledrejection', (e) => {
+            results.innerHTML += `<p>❌ Promise Rejection: ${e.reason}</p>`;
+        });
+        
+        document.head.appendChild(script);
+        
+        // Also load CSS
+        const link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = '/assets/index-BtlcbsrB.css';
+        document.head.appendChild(link);
+    </script>
+</body>
+</html>

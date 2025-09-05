@@ -1,0 +1,175 @@
+2025-07-13 21:46:49.46
+30788075
+User
+> workspace@1.0.0 start
+2025-07-13 21:46:49.46
+30788075
+User
+> node dist/server/index.js
+2025-07-13 21:47:20.75
+30788075
+User
+6:47:20 PM [express] serving on port 5000
+2025-07-13 21:47:20.81
+f8ebb733
+System
+system: received signal terminated
+2025-07-13 21:47:21.21
+30788075
+User
+6:47:21 PM [vite] Pre-transform error: Failed to load url /src/main.tsx?v=U9A9G_9Qzx1mu-WwDBvvh (resolved id: /src/main.tsx?v=U9A9G_9Qzx1mu-WwDBvvh). Does the file exist?
+2025-07-13 21:47:21.24
+30788075
+System
+command finished with error [npm run start]: exit status 1
+2025-07-13 21:47:22.76
+30788075
+User
+> workspace@1.0.0 start
+2025-07-13 21:47:22.76
+30788075
+User
+> node dist/server/index.js
+2025-07-13 21:47:37.39
+30788075
+User
+6:47:34 PM [express] serving on port 5000
+2025-07-13 21:48:34.08
+fe9d707d
+System
+starting up user application
+2025-07-13 21:48:34.29
+fe9d707d
+System
+forwarding local port 5000 to external port 80 (mapped as 1104)
+2025-07-13 21:48:36.78
+fe9d707d
+User
+> workspace@1.0.0 start
+2025-07-13 21:48:36.78
+fe9d707d
+User
+> node dist/server/index.js
+2025-07-13 21:48:37.99
+fe9d707d
+User
+Re-optimizing dependencies because vite config has changed
+2025-07-13 21:48:38.18
+fe9d707d
+User
+6:48:38 PM [express] serving on port 5000
+2025-07-13 21:48:40.29
+fe9d707d
+User
+6:48:40 PM [vite] Pre-transform error: Failed to load url /src/main.tsx?v=-sv5yExY_ZqXeStOQ-5zx (resolved id: /src/main.tsx?v=-sv5yExY_ZqXeStOQ-5zx). Does the file exist?
+2025-07-13 21:48:40.32
+fe9d707d
+User
+npm notice
+2025-07-13 21:48:40.32
+fe9d707d
+User
+npm notice New major version of npm available! 10.8.2 -> 11.4.2
+2025-07-13 21:48:40.32
+fe9d707d
+User
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.4.2
+2025-07-13 21:48:40.32
+fe9d707d
+User
+npm notice To update run: npm install -g npm@11.4.2
+2025-07-13 21:48:40.32
+fe9d707d
+User
+npm notice
+2025-07-13 21:48:40.33
+fe9d707d
+System
+command finished with error [npm run start]: exit status 1
+2025-07-13 21:48:40.59
+fe9d707d
+User
+> workspace@1.0.0 start
+2025-07-13 21:48:40.59
+fe9d707d
+User
+> node dist/server/index.js
+2025-07-13 21:48:41.08
+fe9d707d
+User
+6:48:41 PM [express] serving on port 5000
+2025-07-13 21:48:41.88
+fe9d707d
+User
+6:48:41 PM [vite] Pre-transform error: Failed to load url /src/main.tsx?v=rFitMKgl1g9i0YQ0gokdd (resolved id: /src/main.tsx?v=rFitMKgl1g9i0YQ0gokdd). Does the file exist?
+2025-07-13 21:48:41.93
+fe9d707d
+System
+command finished with error [npm run start]: exit status 1
+2025-07-13 21:48:42.15
+fe9d707d
+User
+> workspace@1.0.0 start
+2025-07-13 21:48:42.15
+fe9d707d
+User
+> node dist/server/index.js
+2025-07-13 21:48:42.74
+fe9d707d
+User
+6:48:42 PM [express] serving on port 5000
+2025-07-13 21:48:53.84
+fe9d707d
+User
+6:48:53 PM [vite] Pre-transform error: Failed to load url /src/main.tsx?v=kkS0NrAC44IFFGBThT-FF (resolved id: /src/main.tsx?v=kkS0NrAC44IFFGBThT-FF). Does the file exist?
+2025-07-13 21:48:54.89
+fe9d707d
+System
+command finished with error [npm run start]: exit status 1
+2025-07-13 21:48:57.93
+fe9d707d
+User
+> workspace@1.0.0 start
+2025-07-13 21:48:57.93
+fe9d707d
+User
+> node dist/server/index.js
+2025-07-13 21:49:25.29
+fe9d707d
+User
+6:49:22 PM [express] serving on port 5000
+
+Wrap
+
+Colors
+/login
+
+Commit
+Update collections data to include investor ID for more accurate results
+Updates the Collections API to include the investor ID and adds an image.
+
+HU
+
+hurmangroup
+hurmangroup
+committed
+4 days ago
+1 parent 
+Filter changed files
+Showing 3 changed files.
+
+
+Unified
+
+Split
+Screenshot 2025-07-09 at 11.27.00_1752049623861.png
+attached_assets
+Added
+replit.md
+Modified
+cemes-api.ts
+server
+Modified
+FranchiseDashboard - Replit
+Could not connect to the reCAPTCHA service. Please check your internet connection and reload to get a reCAPTCHA challenge.
+Could not connect to the reCAPTCHA service. Please check your internet connection and reload to get a reCAPTCHA challenge.

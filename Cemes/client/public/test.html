@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEMES Test Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 50px; }
+        .test-section { margin: 20px 0; padding: 20px; border: 1px solid #ccc; }
+        .success { color: green; }
+        .error { color: red; }
+    </style>
+</head>
+<body>
+    <h1>CEMES Test Page</h1>
+    
+    <div class="test-section">
+        <h2>Static Content Test</h2>
+        <p class="success">✅ This page loads correctly if you can see this text.</p>
+    </div>
+    
+    <div class="test-section">
+        <h2>API Test</h2>
+        <button onclick="testAPI()">Test Live KPIs API</button>
+        <div id="api-result"></div>
+    </div>
+
+    <script>
+        async function testAPI() {
+            const resultDiv = document.getElementById('api-result');
+            resultDiv.innerHTML = 'Testing...';
+            
+            try {
+                const response = await fetch('/api/cashflow/live-kpis');
+                const data = await response.json();
+                resultDiv.innerHTML = '<p class="success">✅ API working: Collections today: ' + data.collectionsToday + '</p>';
+            } catch (error) {
+                resultDiv.innerHTML = '<p class="error">❌ API error: ' + error.message + '</p>';
+            }
+        }
+        
+        // Test on page load
+        window.onload = function() {
+            console.log('Test page loaded successfully');
+            testAPI();
+        };
+    </script>
+</body>
+</html>

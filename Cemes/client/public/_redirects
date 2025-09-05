@@ -1,0 +1,5 @@
+# API routes - let Functions handle these
+/api/* /api/:splat 200
+
+# SPA routes - serve index.html for all routes
+/* /index.html 200

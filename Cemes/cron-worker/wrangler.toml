@@ -1,0 +1,11 @@
+name = "cemes-auto-updater"
+main = "src/index.ts"
+compatibility_date = "2025-07-28"
+compatibility_flags = ["nodejs_compat"]
+
+# Cron trigger - runs every 15 minutes
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+CEMES_APP_URL = "https://b550d22d.cemes.pages.dev"

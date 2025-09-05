@@ -1,0 +1,171 @@
+Create a modern, visually stunning, and fully responsive web application for a franchisee lending dashboard. The application must be built using React and incorporate a modern JavaScript charting library like Recharts or Chart.js for all data visualizations.
+
+The design should precisely follow the provided style references: a clean, minimalist, light-themed aesthetic with a focus on clarity, usability, and data accessibility. The application must include a sleek login page and a main dashboard with a fixed side-navigation to switch between three key views: Executive Overview, Cash Flow & Liquidity Tracker, and Communication Center.
+
+Part 1: The Login Page
+Design & Layout:
+
+Aesthetic: Minimalist, clean, and professional, drawing inspiration from the provided "send money" screenshot.
+
+Background: A simple, light gray or off-white background (#F8F9FA).
+
+Logo: A prominent placeholder for the company logo at the top.
+
+Form: A centered, elegantly styled form with clear headings. The layout should be spacious and uncluttered.
+
+Input Fields: Modern input fields with labels above them. When active, they should have a subtle blue border.
+
+Buttons: A primary "Login" button with a solid blue background (#0052FF or similar), white text, and rounded corners. Include a "Forgot Password?" link below.
+
+Responsiveness: The layout must be fully responsive, ensuring a perfect user experience on desktop, tablet, and mobile devices.
+
+Part 2: The Main Dashboard
+Global Styles & Layout:
+Main Layout: A fixed vertical navigation sidebar on the left and a main content area on the right, as seen in the "Sequence" dashboard screenshot.
+
+Color Palette:
+
+Primary Background: White (#FFFFFF).
+
+Secondary Background/Sidebar: Light Gray (#F8F9FA).
+
+Primary Accent (Buttons, Links, Active Nav): A strong blue (#0052FF).
+
+Positive Indicators/Charts: Green (#28A745).
+
+Negative Indicators/Alerts: Red (#DC3545).
+
+Text: Dark gray/charcoal (#212529) for body, lighter gray for secondary text.
+
+Typography: Use a clean, highly readable sans-serif font like 'Inter'.
+
+Side Navigation: The sidebar should contain icons and text labels for "Dashboard," "Cash Flow," and "Communications." The active link should be highlighted.
+
+Cards/Widgets: All data modules will be presented in cards with a clean white background, a very subtle 1px border (#E0E2E7), and rounded corners. Avoid heavy box shadows to maintain the light, airy feel.
+
+Charts & Interactivity: All charts must be created using Recharts or Chart.js. They must be interactive, featuring smooth animations and tooltips that appear on hover to reveal specific data points. The visual style of the charts should be clean and minimalist, with thin bars and lines.
+
+Section A: Executive Dashboard (Default View)
+Title: DIGITAL MICRO-CREDIT EXECUTIVE DASHBOARD
+
+Include a modern, dropdown-style date selector (e.g., "Last 30 days," "This Month").
+
+1. Key Metrics Section:
+
+A row of 4 KPI cards. Each card should have a clean layout with the title, the large-font value, and the percentage change below it.
+
+KPIs:
+
+Total Loans Disbursed: KES 650M, ▲ 2%
+
+Active Borrowers: 12.5K, ▲ 4%
+
+Repayment Rate: 92%, ▼ 1%
+
+PAR 30 Days: 4.3%, ▲ 0.2%
+
+2. Charting Section (Grid Layout):
+
+Arrange the following charts in a 2x2 grid for a balanced layout.
+
+Delinquency Trends:
+
+A clean line chart showing delinquency rates. Use a smooth curve for the line.
+
+Include a summary annotation below: "15% increase in late payments MoM - Focus on SME segment."
+
+Portfolio Health (PAR by Loan Age):
+
+A simple, stacked horizontal bar chart. Keep it clean with minimal labels, relying on tooltips for detailed values (KES amounts).
+
+Concentration Risk:
+
+A donut chart with "38%" displayed clearly in the center.
+
+Annotation: "Top 10% borrowers = KES 247M (38% of portfolio)."
+
+Rollover Loans:
+
+A simple card displaying the large value ("KES 143M") and MoM change ("▲ 12% MoM").
+
+Annotation below: "Agriculture sector dominates rollovers (62%)."
+
+3. Financial Health Section:
+
+A full-width card at the bottom.
+
+Content: "Net Realizable Interest Income (NRII): KES 93.6M (14.5% yield) ▼ 0.5% MoM".
+
+Section B: Cash Flow & Liquidity Tracker
+1. Top-Level KPIs & Cash Flow Chart (Main View):
+
+The top of the page should feature the main "Cash Flow" combination bar/line chart.
+
+Chart Style: Bars should be green for positive (income) and red for negative (disbursements). The line for the reserve target should be a subtle dashed line.
+
+To the right of the chart, display two summary cards:
+
+Income: (e.g., KES 12,378.20, ▲ 5.0%)
+
+Expense: (e.g., KES 5,788.21, ▼ 2.5%)
+
+2. Supporting Data (Below the Main Chart):
+
+A row of cards for key accounts/metrics:
+
+Today's Collections: KES 3,450,000
+
+Today's Disbursements: KES 2,800,000
+
+Net Daily Cash Flow: KES +650,000
+
+Franchise Financing Table:
+
+A clean, modern table with clear headings and alternating row colors for readability.
+
+Columns: Franchisee, Loan (KES), Repaid (KES), Rate (%), Due Date.
+
+Alerts & Projections Column:
+
+A dedicated column for important, actionable information.
+
+Liquidity Alerts: A card with a warning icon.
+
+High Defaults: An alert card showing the PAR rate.
+
+Projections (Next 30 Days): A simple list view.
+
+Section C: Communication Dashboard
+1. Communication KPIs:
+
+A row of 5 KPI cards featuring minimalist, line-art icons.
+
+Today's Calls: (Phone Icon) 245
+
+Missed Calls: (Warning Icon) 12
+
+Automated SMS: (Chat Bubble Icon) 150
+
+Avg. Call Duration: 2m 15s
+
+Collection Rate: (Checkmark Icon) 78%
+
+2. Real-Time Call Logs:
+
+A clean table with columns: Time, Borrower, Agent, Status, Action.
+
+Use colored tags/pills for "Status" (e.g., green for "Success", red for "Missed").
+
+3. Agent Performance & Analytics (Side-by-Side):
+
+Place these two cards next to each other.
+
+Agent Performance:
+
+A list of agents with clean, horizontal progress bars. Use the primary blue accent color for the bars.
+
+Call Analytics (Calls vs. Resolutions):
+
+A simple, grouped bar chart created with Recharts/Chart.js.
+
+X-axis: Days of the week. Y-axis: Number of calls.

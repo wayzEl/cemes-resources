@@ -1,0 +1,223 @@
+2025-07-13T18:40:25Z info: Pushing pid1 binary layer...
+2025-07-13T18:40:26Z info: Pushing Repl layer...
+2025-07-13T18:40:26Z info: Pushing hosting layer...
+2025-07-13T18:40:26Z info: Retrieved cached nix layer
+2025-07-13T18:40:26Z info: Created hosting layer
+2025-07-13T18:40:27Z info: Created pid1 binary layer
+2025-07-13T18:40:43Z info: Created Repl layer
+2025-07-13T18:40:44Z info: Pushed image manifest
+2025-07-13T18:40:44Z info: Pushed soci index manifest
+2025-07-13T18:40:48Z info: Creating Autoscale service
+> node dist/server/index.js
+starting up user application
+Re-optimizing dependencies because vite config has changed
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async open (node:internal/fs/promises:639:25)
+    at async open (node:internal/fs/promises:639:25)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+> workspace@1.0.0 start
+starting up user application
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+6:42:40 PM [express] serving on port 5000
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+> workspace@1.0.0 start
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+> node dist/server/index.js
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+Error: ENOENT: no such file or directory, open '/home/runner/workspace/dist/client/index.html'
+    at async open (node:internal/fs/promises:639:25)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+    at async open (node:internal/fs/promises:639:25)
+    at async file:///home/runner/workspace/dist/server/vite.js:42:28
+    at async open (node:internal/fs/promises:639:25)
+    at async Object.readFile (node:internal/fs/promises:1242:14)
+2025-07-13T18:43:54Z error: The deployment is failing health checks. This can happen if the application isn't responding, responds with an error, or doesn't respond in time. Health checks are sent to the / endpoint by default and must respond as soon as possible. Make sure that the / endpoint is implemented and returns a 200 status code in a timely manner. Avoid doing expensive or long running operations on the / endpoint, prefer deferring them to a different route. Check the logs for more information.

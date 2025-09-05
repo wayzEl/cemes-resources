@@ -1,0 +1,72 @@
+. Disbursements Today
+Yes, this is directly available. You have two ways to get this figure:
+Method 1 (Detailed Raw Data):
+Fetch data from the live Cemes endpoint and perform the calculation yourself. This gives you the full transaction list.
+Endpoint: GET /api/cemes/disbursements-today
+Calculation: Sum the value of the disbursedAmount key for every transaction in the returned array.
+Generated code
+Total Disbursements Today = SUM(transaction.disbursedAmount)
+Use code with caution.
+Using the example data, this would be 8000.
+Method 2 (Pre-calculated Summary):
+The main dashboard metrics endpoint provides this as a ready-to-use figure.
+Endpoint: GET /api/dashboard/metrics
+Field: todaysDisbursements
+Example Value: "8000"
+2. Expenses Today
+This is only partially available. The API tracks transactional expenses very well, but not general operational expenses.
+What you CAN calculate (Transactional Expenses):
+Endpoint 1: GET /api/cemes/disbursements-today
+Calculation: Sum the mpesaCharges for all disbursement transactions.
+Endpoint 2: GET /api/cemes/withdrawals-daily
+Calculation: Sum the mpesaCharges for all investor withdrawal transactions.
+Total Transactional Expenses Today = (SUM of disbursement mpesaCharges) + (SUM of withdrawal mpesaCharges)
+Using the example data: 11 (from disbursements) + 15 (from withdrawals) = 26
+What is MISSING (Operational Expenses):
+The API does not have endpoints for crucial operational expenses like:
+Salaries and wages
+Rent for branch offices
+Utilities (electricity, internet)
+Marketing costs
+Other administrative overhead
+Therefore, you can calculate Transactional Expenses, but not the Total Business Expenses for the day.
+3. Collections Today
+Yes, this is directly available. Similar to disbursements, you have two methods.
+Method 1 (Detailed Raw Data):
+Endpoint: GET /api/cemes/collections-today
+Calculation: Sum the value of the transAmount key for every transaction in the array.
+Generated code
+Total Collections Today = SUM(transaction.transAmount)
+Use code with caution.
+Using the example data, this would be 1000. (Note: the dashboard metric shows a higher value, 62603, implying the single transaction in the example is just a small sample).
+Method 2 (Pre-calculated Summary):
+Endpoint: GET /api/dashboard/metrics
+Field: todaysCollections
+Example Value: "62603"
+4. NET Cash Flow
+Yes, this is available and can be calculated with a high degree of accuracy for financial movements.
+The Net Cash Flow represents the total money that moved into the company minus the total money that moved out.
+Method 1 (Pre-calculated Summary):
+The dashboard provides a direct figure, but it's important to understand how it's calculated.
+Endpoint: GET /api/dashboard/metrics
+Field: netDailyCashFlow
+Example Value: "54603"
+Method 2 (Manual Calculation):
+To get a true picture of daily cash movement, you must account for all inflows and outflows the API tracks.
+Formula:
+Net Cash Flow = (Collections) - (Disbursements + Investor Withdrawals + Transactional Expenses)
+Calculation Steps:
+Get Total Collections from GET /api/cemes/collections-today.
+Get Total Disbursements from GET /api/cemes/disbursements-today.
+Get Total Investor Withdrawals by summing the amount field from GET /api/cemes/withdrawals-daily.
+Get Total Transactional Expenses (as calculated in the "Expenses Today" section).
+Plug them into the formula.
+Example Calculation based on the Documentation:
+Collections = 62603 (from dashboard metric)
+Disbursements = 8000 (from dashboard metric)
+Investor Withdrawals = 5000 (from withdrawals-daily example)
+Transactional Expenses = 11 (from disbursements) + 15 (from withdrawals) = 26
+Net Cash Flow = 62603 - (8000 + 5000 + 26)
+Net Cash Flow = 62603 - 13026
+Net Cash Flow = 49,577
+Important Insight: The pre-calculated netDailyCashFlow in the dashboard (54603) is derived from 62603 (Collections) - 8000 (Disbursements). This means the dashboard's summary metric conveniently ignores investor withdrawals and M-Pesa charges. For a true cash flow picture, you must perform the manual calculation.

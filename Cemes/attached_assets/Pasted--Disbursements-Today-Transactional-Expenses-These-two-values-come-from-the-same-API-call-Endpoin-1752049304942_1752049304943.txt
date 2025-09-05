@@ -1,0 +1,67 @@
+. Disbursements Today & Transactional Expenses
+These two values come from the same API call.
+Endpoint: /api/Franchise/DisbursementsToday
+Logic: The front-end calls this endpoint for today's date. It then sums the disbursedAmount for the "Disbursements Today" card and sums the mpesaCharges for the "Transactional Expenses" card.
+Curl Command:
+Generated bash
+curl -X POST 'https://api.cemesportal.com/api/Franchise/DisbursementsToday?branchName=KAKAMEGA&startDate=2024-07-09&endDate=2024-07-09' -H 'accept: */*' -d ''
+Use code with caution.
+Bash
+Example Response Format:
+To get a value like KES 250,000 for disbursements and KES 1,150 for M-Pesa charges, the response would look like this:
+Generated json
+[
+  {
+    "entityUnit": 119,
+    "loanId": 864991,
+    "ro": "JOHN DOE",
+    "branchName": "KAKAMEGA",
+    "disbursedAmount": 150000.00,
+    "mpesaCharges": 750.00,
+    "disbursmentDate": "2024-07-09T10:15:00.000"
+  },
+  {
+    "entityUnit": 119,
+    "loanId": 864992,
+    "ro": "JANE SMITH",
+    "branchName": "KAKAMEGA",
+    "disbursedAmount": 100000.00,
+    "mpesaCharges": 400.00,
+    "disbursmentDate": "2024-07-09T11:30:00.000"
+  }
+]
+Use code with caution.
+Json
+B. Collections Today
+Endpoint: /api/Franchise/CollectionsToday
+Logic: The front-end calls this endpoint for today's date and sums the transAmount from all objects in the array.
+Curl Command:
+Generated bash
+curl -X POST 'https://api.cemesportal.com/api/Franchise/CollectionsToday?branchName=KAKAMEGA&startDate=2024-07-09&endDate=2024-07-09' -H 'accept: */*' -d ''
+Use code with caution.
+Bash
+Example Response Format:
+To get a value like KES 400,000, the response would look like this:
+Generated json
+[
+  {
+    "entityUnit": 119,
+    "ro": "PETER JONES",
+    "branchName": "KAKAMEGA",
+    "transAmount": 250000.00,
+    "transTime": "2024-07-09T09:05:00.000"
+  },
+  {
+    "entityUnit": 119,
+    "ro": "MARY ANNE",
+    "branchName": "KAKAMEGA",
+    "transAmount": 150000.00,
+    "transTime": "2024-07-09T12:45:00.000"
+  }
+]
+Use code with caution.
+Json
+C. NET Cash Flow
+This is calculated on the front-end. It is not a direct API call.
+Logic: (Total Collections Today) - (Total Disbursements Today)
+Example: 400,000 - 250,000 = +150,000

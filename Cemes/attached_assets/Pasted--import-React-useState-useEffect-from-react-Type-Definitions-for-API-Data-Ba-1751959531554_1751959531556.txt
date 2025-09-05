@@ -1,0 +1,178 @@
+
+import React, { useState, useEffect } from 'react';
+
+// --- Type Definitions for API Data ---
+// Based on the provided endpoint documentation
+
+interface Disbursement {
+  entityUnit: number;
+  loanId: number;
+  ro: string;
+  branchName: string;
+  disbursedAmount: number;
+  mpesaCharges: number;
+  disbursmentDate: string;
+}
+
+interface Collection {
+  entityUnit: number;
+  ro: string;
+  branchName: string;
+  transAmount: number;
+  transTime: string;
+}
+
+interface BranchStats {
+  disbursements: number;
+  expenses: number;
+  collections: number;
+}
+
+// --- API Fetching Logic ---
+
+const API_BASE_URL = 'https://api.cemesportal.com/api/Franchise';
+const INVESTOR_ID = 35034; // Using the example investorId
+
+// Fetches both disbursements and collections for a given date range
+async function fetchBranchData(startDate: string, endDate: string): Promise<[Disbursement[], Collection[]]> {
+  const headers = { 'accept': '*/*' };
+
+  const disbursementsUrl = `${API_BASE_URL}/DisbursementsToday?investorId=${INVESTOR_ID}&startDate=${startDate}&endDate=${endDate}`;
+  const collectionsUrl = `${API_BASE_URL}/CollectionsToday?investorId=${INVESTOR_ID}&startDate=${startDate}&endDate=${endDate}`;
+
+  // Fetch both endpoints in parallel for efficiency
+  const [disbursementsResponse, collectionsResponse] = await Promise.all([
+    fetch(disbursementsUrl, { method: 'POST', headers }),
+    fetch(collectionsUrl, { method: 'POST', headers }),
+  ]);
+
+  if (!disbursementsResponse.ok || !collectionsResponse.ok) {
+    throw new Error('Failed to fetch data from one or more endpoints.');
+  }
+
+  const disbursements = await disbursementsResponse.json() as Disbursement[];
+  const collections = await collectionsResponse.json() as Collection[];
+
+  return [disbursements, collections];
+}
+
+// --- Calculation Logic ---
+
+function calculateBranchStats(
+  disbursements: Disbursement[],
+  collections: Collection[],
+  branchName: string
+): BranchStats {
+  // Filter data for the specific branch
+  const branchDisbursements = disbursements.filter(d => d.branchName === branchName);
+  const branchCollections = collections.filter(c => c.branchName === branchName);
+
+  // Calculate total disbursements for the branch
+  const totalDisbursements = branchDisbursements.reduce(
+    (sum, current) => sum + current.disbursedAmount,
+    0
+  );
+
+  // Calculate total transactional expenses (mpesaCharges) from the disbursements
+  const totalExpenses = branchDisbursements.reduce(
+    (sum, current) => sum + current.mpesaCharges,
+    0
+  );
+
+  // Calculate total collections for the branch
+  const totalCollections = branchCollections.reduce(
+    (sum, current) => sum + current.transAmount,
+    0
+  );
+
+  return {
+    disbursements: totalDisbursements,
+    expenses: totalExpenses,
+    collections: totalCollections,
+  };
+}
+
+
+// --- React Component ---
+
+interface BranchDashboardProps {
+  branchName: string;
+}
+
+const BranchDashboard: React.FC<BranchDashboardProps> = ({ branchName }) => {
+  const [stats, setStats] = useState<BranchStats | null>(null);
+  const [isLoading, setIsLoading] = useState<boolean>(true);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    const today = new Date().toISOString().split('T')[0]; // Get date in YYYY-MM-DD format
+
+    const getStats = async () => {
+      try {
+        setIsLoading(true);
+        const [disbursements, collections] = await fetchBranchData(today, today);
+        const calculatedStats = calculateBranchStats(disbursements, collections, branchName);
+        setStats(calculatedStats);
+      } catch (err) {
+        setError(err instanceof Error ? err.message : 'An unknown error occurred.');
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
+    getStats();
+  }, [branchName]); // Re-run the effect if the branchName prop changes
+
+  if (isLoading) {
+    return <div>Loading dashboard for {branchName}...</div>;
+  }
+
+  if (error) {
+    return <div>Error: {error}</div>;
+  }
+
+  return (
+    <div style={{ fontFamily: 'sans-serif', border: '1px solid #ccc', padding: '16px', borderRadius: '8px' }}>
+      <h2 style={{ borderBottom: '1px solid #eee', paddingBottom: '8px' }}>
+        Daily Summary for {branchName}
+      </h2>
+      {stats ? (
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '16px' }}>
+          <div style={{ padding: '16px', background: '#e0f7fa', borderRadius: '4px' }}>
+            <h3 style={{ marginTop: 0 }}>Disbursements Today</h3>
+            <p style={{ fontSize: '24px', margin: 0 }}>{stats.disbursements.toLocaleString()}</p>
+          </div>
+          <div style={{ padding: '16px', background: '#fff3e0', borderRadius: '4px' }}>
+            <h3 style={{ marginTop: 0 }}>Transactional Expenses</h3>
+            <p style={{ fontSize: '24px', margin: 0 }}>{stats.expenses.toLocaleString()}</p>
+          </div>
+          <div style={{ padding: '16px', background: '#e8f5e9', borderRadius: '4px' }}>
+            <h3 style={{ marginTop: 0 }}>Collections Today</h3>
+            <p style={{ fontSize: '24px', margin: 0 }}>{stats.collections.toLocaleString()}</p>
+          </div>
+        </div>
+      ) : (
+        <p>No data available for {branchName}.</p>
+      )}
+    </div>
+  );
+};
+
+export default BranchDashboard;
+
+/*
+// --- Example Usage ---
+// You would use this component in your application like this:
+//
+// import BranchDashboard from './BranchDashboard';
+//
+// function App() {
+//   return (
+//     <div>
+//       <h1>CEMES Franchise Dashboard</h1>
+//       <BranchDashboard branchName="KWALE" />
+//       <BranchDashboard branchName="KISII" />
+//     </div>
+//   );
+// }
+*/

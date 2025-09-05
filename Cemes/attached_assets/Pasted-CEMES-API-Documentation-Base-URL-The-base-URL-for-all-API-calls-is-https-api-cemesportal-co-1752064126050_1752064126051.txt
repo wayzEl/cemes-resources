@@ -1,0 +1,116 @@
+CEMES API Documentation
+
+
+  Base URL
+  The base URL for all API calls is: https://api.cemesportal.com
+
+
+  Authentication
+  While a login endpoint (/api/Franchise/User/Login) exists, no explicit authentication (e.g., API keys, tokens) was
+  required or used in the provided curl commands for the data retrieval endpoints. Users should refer to the API provider
+  for specific authentication mechanisms if required for production environments.
+
+  Common Parameters
+  The following query parameters are commonly used across multiple endpoints:
+
+
+   * branchName (string): The name of the branch (e.g., KAKAMEGA).
+   * startDate (date-time): The start date for the data in YYYY-MM-DD format (e.g., 2024-07-09).
+   * endDate (date-time): The end date for the data in YYYY-MM-DD format (e.g., 2024-07-09).
+   * investorId (integer): The unique identifier for an investor (e.g., 35034). Note: This parameter was found to be crucial
+     for retrieving data from the DisbursementsToday and CollectionsToday endpoints during testing.
+
+  Endpoints
+
+  A. Disbursements Today & Transactional Expenses
+
+  These two values are derived from the same API call.
+
+
+   * Endpoint: /api/Franchise/DisbursementsToday
+   * Method: POST
+   * Description: Retrieves disbursement data for a specified date range and investor.
+   * Logic: The front-end calls this endpoint for a given date and investor. It then sums the disbursedAmount for the
+     "Disbursements Today" card and sums the mpesaCharges for the "Transactional Expenses" card.
+   * Parameters: branchName, startDate, endDate, investorId
+   * Example Curl Command:
+
+
+   1     curl -X POST
+     'https://api.cemesportal.com/api/Franchise/DisbursementsToday?branchName=KAKAMEGA&startDate=2024-07-09&endDate=20
+     24-07-09&investorId=35034' -H 'accept: */*' -d ''
+
+   * Example Response Format:
+
+
+    1     [
+    2       {
+    3         "entityUnit": 119,
+    4         "loanId": 864991,
+    5         "ro": "JOHN DOE",
+    6         "branchName": "KAKAMEGA",
+    7         "disbursedAmount": 150000.00,
+    8         "mpesaCharges": 750.00,
+    9         "disbursmentDate": "2024-07-09T10:15:00.000"
+   10       },
+   11       {
+   12         "entityUnit": 119,
+   13         "loanId": 864992,
+   14         "ro": "JANE SMITH",
+   15         "branchName": "KAKAMEGA",
+   16         "disbursedAmount": 100000.00,
+   17         "mpesaCharges": 400.00,
+   18         "disbursmentDate": "2024-07-09T11:30:00.000"
+   19       }
+   20     ]
+
+   * Front-end Calculation:
+       * Disbursements Today: Sum of disbursedAmount from all objects in the array.
+       * Transactional Expenses: Sum of mpesaCharges from all objects in the array.
+
+  B. Collections Today
+
+
+   * Endpoint: /api/Franchise/CollectionsToday
+   * Method: POST
+   * Description: Retrieves collection data for a specified date range and investor.
+   * Logic: The front-end calls this endpoint for a given date and investor and sums the transAmount from all objects in the
+     array.
+   * Parameters: branchName, startDate, endDate, investorId
+   * Example Curl Command:
+
+
+   1     curl -X POST
+     'https://api.cemesportal.com/api/Franchise/CollectionsToday?branchName=KAKAMEGA&startDate=2024-07-09&endDate=2024
+     -07-09&investorId=35034' -H 'accept: */*' -d ''
+
+   * Example Response Format:
+
+
+    1     [
+    2       {
+    3         "entityUnit": 119,
+    4         "ro": "PETER JONES",
+    5         "branchName": "KAKAMEGA",
+    6         "transAmount": 250000.00,
+    7         "transTime": "2024-07-09T09:05:00.000"
+    8       },
+    9       {
+   10         "entityUnit": 119,
+   11         "ro": "MARY ANNE",
+   12         "branchName": "KAKAMEGA",
+   13         "transAmount": 150000.00,
+   14         "transTime": "2024-07-09T12:45:00.000"
+   15       }
+   16     ]
+
+   * Front-end Calculation:
+       * Collections Today: Sum of transAmount from all objects in the array.
+
+  C. NET Cash Flow
+
+
+  This value is calculated on the front-end and is not a direct API call.
+
+
+   * Logic: (Total Collections Today) - (Total Disbursements Today)

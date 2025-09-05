@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Master Data Integrity Analysis Report</title>
+    <style>
+        body { font-family: system-ui, sans-serif; margin: 0; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header { background: linear-gradient(135deg, #dc3545, #6f42c1); color: white; padding: 30px; border-radius: 12px; margin-bottom: 30px; }
+        .status-badge { display: inline-block; padding: 8px 16px; border-radius: 20px; font-weight: bold; text-transform: uppercase; }
+        .status-critical { background: #dc3545; color: white; }
+        .status-warning { background: #ffc107; color: #212529; }
+        .status-healthy { background: #28a745; color: white; }
+        .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 30px 0; }
+        .metric-card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-left: 5px solid #007bff; }
+        .metric-value { font-size: 2.5em; font-weight: bold; color: #007bff; margin-bottom: 10px; }
+        .metric-label { color: #6c757d; font-size: 1.1em; }
+        .findings-section { background: white; padding: 25px; border-radius: 12px; margin: 20px 0; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .finding-item { padding: 20px; margin: 15px 0; border-radius: 8px; border-left: 4px solid #dc3545; }
+        .finding-critical { background: #fff5f5; border-left-color: #dc3545; }
+        .finding-warning { background: #fffdf5; border-left-color: #ffc107; }
+        .finding-info { background: #f8f9ff; border-left-color: #007bff; }
+        .action-item { background: #f8f9fa; padding: 15px; margin: 10px 0; border-radius: 8px; border-left: 4px solid #28a745; }
+        .action-immediate { border-left-color: #dc3545; background: #fff5f5; }
+        .action-high { border-left-color: #ffc107; background: #fffdf5; }
+        .timeline { color: #6c757d; font-size: 0.9em; margin-top: 5px; }
+        .tech-details { background: #f8f9fa; padding: 20px; border-radius: 8px; font-family: 'Courier New', monospace; font-size: 0.9em; }
+        .health-score { font-size: 3em; font-weight: bold; text-align: center; margin: 20px 0; }
+        .health-score.high { color: #28a745; }
+        .health-score.medium { color: #ffc107; }
+        .health-score.low { color: #dc3545; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Master Data Integrity Analysis Report</h1>
+            <p><strong>Analysis Period:</strong> 2025-07-27 to 2025-08-13</p>
+            <p><strong>Generated:</strong> 2025-08-17T14:51:46.115Z</p>
+            <p><strong>Report Version:</strong> 2.0</p>
+        </div>
+
+        <div class="findings-section">
+            <h2>🎯 Executive Summary</h2>
+            <div style="text-align: center; margin: 30px 0;">
+                <span class="status-badge status-healthy">
+                    HEALTHY
+                </span>
+            </div>
+            
+            <div class="health-score high">
+                100%
+            </div>
+            <p style="text-align: center; color: #6c757d; font-size: 1.2em;">Overall Data Quality Score</p>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">4</div>
+                    <div class="metric-label">Branches Analyzed</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" style="color: #dc3545;">0</div>
+                    <div class="metric-label">Critical Issues</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">0</div>
+                    <div class="metric-label">Total Issues</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">18</div>
+                    <div class="metric-label">Days Analyzed</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="findings-section">
+            <h2>🚨 Business Impact Assessment</h2>
+            <div class="finding-item finding-info">
+                <h3>Risk Level: LOW</h3>
+                <p><strong>Financial Risk:</strong> MINIMAL</p>
+                <p><strong>Operational Risk:</strong> MINIMAL</p>
+                <p><strong>Reputational Risk:</strong> MINIMAL</p>
+                
+            </div>
+        </div>
+
+        <div class="findings-section">
+            <h2>🔥 Key Findings</h2>
+            
+        </div>
+
+        <div class="findings-section">
+            <h2>🎯 Comprehensive Action Plan</h2>
+            
+                <div class="action-item action-high">
+                    <h3>Implement automated data integrity monitoring</h3>
+                    <p><strong>Priority:</strong> HIGH</p>
+                    <p><strong>Category:</strong> System Health</p>
+                    <p><strong>Owner:</strong> DevOps Team</p>
+                    <p>Deploy continuous monitoring to catch issues early</p>
+                    <div class="timeline"><strong>Timeline:</strong> Within 24 hours</div>
+                </div>
+            
+                <div class="action-item action-medium">
+                    <h3>Establish data quality governance procedures</h3>
+                    <p><strong>Priority:</strong> MEDIUM</p>
+                    <p><strong>Category:</strong> Process Improvement</p>
+                    <p><strong>Owner:</strong> Data Team</p>
+                    <p>Create standardized procedures for data validation and quality assurance</p>
+                    <div class="timeline"><strong>Timeline:</strong> Within 1 week</div>
+                </div>
+            
+        </div>
+
+        <div class="findings-section">
+            <h2>🔧 Technical Details</h2>
+            <div class="tech-details">
+                <strong>Analysis Components Status:</strong><br>
+                • Advanced Analyzer: COMPLETED<br>
+                • Discrepancy Detector: COMPLETED<br>
+                • Continuous Monitor: PENDING<br><br>
+                
+                <strong>Environment:</strong><br>
+                • Node.js Version: v24.1.0<br>
+                • Platform: darwin<br>
+                • Analysis Duration: 0s<br>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; padding: 20px; background: white; border-radius: 8px; text-align: center;">
+            <h2>📊 Next Steps</h2>
+            <p>This comprehensive analysis has identified critical data integrity issues requiring immediate attention.</p>
+            <p><strong>Recommended immediate action:</strong> Address all CRITICAL severity issues within 2 hours.</p>
+            <p><strong>Generated by:</strong> Master Data Integrity Analysis Suite v2.0</p>
+            <p><strong>Report ID:</strong> 2025-08-17T14:51:46.115Z</p>
+        </div>
+    </div>
+</body>
+</html>

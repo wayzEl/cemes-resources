@@ -1,0 +1,42 @@
+/* The container for the dots */
+.loading-dots-container {
+    display: flex;
+    align-items: flex-end; /* Aligns dots to the bottom */
+}
+
+/* Styling for each individual dot */
+.loading-dot {
+    margin: 0 8px; /* Adds space between the dots */
+    border-radius: 50%; /* Makes the squares into circles */
+    
+    /* Attaching the animation */
+    animation: bounce-loading 1.2s infinite ease-in-out;
+}
+
+/* First dot - red */
+.loading-dot-1 {
+    background-color: #E63946;
+    animation-delay: 0s;
+}
+
+/* Second dot - gray */
+.loading-dot-2 {
+    background-color: #B0B0B0;
+    animation-delay: 0.2s;
+}
+
+/* Third dot - yellow */
+.loading-dot-3 {
+    background-color: #F1C40F;
+    animation-delay: 0.4s;
+}
+
+/* The @keyframes rule defines the animation */
+@keyframes bounce-loading {
+    0%, 60%, 100% {
+        transform: translateY(0); /* Dot is at the bottom */
+    }
+    30% {
+        transform: translateY(-30px); /* Dot moves up */
+    }
+}

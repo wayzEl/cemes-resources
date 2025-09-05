@@ -1,0 +1,17 @@
+name = "cemes"
+compatibility_date = "2025-07-28"
+compatibility_flags = ["nodejs_compat"]
+
+pages_build_output_dir = "dist/public"
+
+[vars]
+NODE_ENV = "production"
+# POSTGRES_URL is configured via Cloudflare Pages project settings
+# GEMINI_API_KEY is configured via Cloudflare Pages project settings
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cemes"
+database_id = "9ef20cd8-c9f7-4a10-b7fa-ee02c6761fd5"
+
+# Note: Cron triggers are handled by a separate Worker, not Pages
