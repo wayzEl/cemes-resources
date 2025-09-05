@@ -1,0 +1,34 @@
+[dotenv@17.2.1] injecting env (2) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+🔧 Config
+   InvestorId: 33906
+   Base URL: https://13bafadb.cemes.pages.dev
+   CSV (25th): /Users/lunani/Downloads/25th-august-balances-simple.csv
+   CSV (28th): /Users/lunani/Downloads/28th-august-opening-balances-simple.csv
+   Window: 2025-08-26 .. 2025-08-27
+   Debug branch: NAIVASHA
+   OB backup CSV: /Users/lunani/Downloads/cemes live/Cemes/backups/2025-08-05/opening_balances_backup.csv
+   OB CSV entity map: 67 entries
+⚠️ Failed to load branches from API: 503
+⚠️ Failed to load branches from DB: relation "branches" does not exist
+
+🚦 Checking 67 branches in serial...
+   BISIL            OB25=473,185.38 NET=42,079 -> OB28=515,264.38 (exp 515,264.38 | Δ=0)
+   BONDO            OB25=2,180,034.31 NET=31,504 -> OB28=2,211,538.31 (exp 1,411,250.81 | Δ=-800,287.5)
+   BUNGOMA          OB25=464,531.56 NET=52,543 -> OB28=517,074.56 (exp 348,152.56 | Δ=-168,922)
+   CHAKA            OB25=1,637,065.58 NET=-47,941 -> OB28=1,589,124.58 (exp 1,589,124.58 | Δ=0)
+   CHUKA            OB25=665,920.15 NET=5,607 -> OB28=671,527.15 (exp 441,952.15 | Δ=-229,575)
+   ELDAMA RAVINE    OB25=360,888.11 NET=75,115 -> OB28=436,003.11 (exp 440,528.11 | Δ=4,525)
+   ENGINEER         OB25=392,588.29 NET=29,877 -> OB28=422,465.29 (exp 422,465.29 | Δ=0)
+   GILGIL           OB25=443,712.02 NET=25,279 -> OB28=468,991.02 (exp 468,991.02 | Δ=0)
+   HOMABAY          OB25=457,307.97 NET=36,605 -> OB28=493,912.97 (exp 243,625.47 | Δ=-250,287.5)
+   ISIBANIA         OB25=821,251.09 NET=26,318 -> OB28=847,569.09 (exp 847,064.09 | Δ=-505)
+   KABARNET         OB25=350,475.27 NET=38,590 -> OB28=389,065.27 (exp 389,065.27 | Δ=0)
+   KACHIBORA        OB25=637,862.49 NET=26,690 -> OB28=664,552.49 (exp 664,552.49 | Δ=0)
+   KAGIO            OB25=549,954.41 NET=46,539 -> OB28=596,493.41 (exp 596,493.41 | Δ=0)
+   KAJIADO          OB25=444,514.17 NET=-2,970 -> OB28=441,544.17 (exp 441,544.17 | Δ=0)
+   KAKAMEGA         OB25=255,335.36 NET=53,752 -> OB28=309,087.36 (exp 309,087.36 | Δ=0)
+   KAPENGURIA       OB25=395,074.92 NET=97,741 -> OB28=492,815.92 (exp 492,815.92 | Δ=0)
+   KAPSABET         OB25=429,254.34 NET=22,659 -> OB28=451,913.34 (exp 451,913.34 | Δ=0)
+   KARATINA         OB25=974,701.82 NET=126,214 -> OB28=1,100,915.82 (exp 1,097,915.82 | Δ=-3,000)
+   KASARANI         OB25=191,811.45 NET=54,073 -> OB28=245,884.45 (exp 246,384.45 | Δ=500)
+   KEHANCHA         OB25=148,645.05 NET=2,429 -> OB28=151,074.05 (exp 151,074.05 | Δ=0)

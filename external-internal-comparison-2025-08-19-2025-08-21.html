@@ -1,0 +1,3081 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>External/Internal Data Comparison Report</title>
+    <style>
+        body { font-family: system-ui, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1400px; margin: 0 auto; }
+        .header { background: linear-gradient(135deg, #2196f3, #1976d2); color: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+        .alert { padding: 15px; margin: 15px 0; border-radius: 8px; }
+        .alert-critical { background: #f8d7da; border: 2px solid #dc3545; color: #721c24; }
+        .alert-high { background: #fff3e0; border: 2px solid #ff9800; color: #8b4513; }
+        .alert-success { background: #d4edda; border: 2px solid #28a745; color: #155724; }
+        .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+        .metric-card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .metric-value { font-size: 1.8em; font-weight: bold; }
+        .metric-label { color: #666; font-size: 0.9em; margin-top: 5px; }
+        .severity-critical { color: #dc3545; }
+        .severity-high { color: #ff9800; }
+        .severity-medium { color: #2196f3; }
+        .severity-low { color: #4caf50; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; background: white; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
+        th { background: #f8f9fa; font-weight: 600; }
+        .branch-section { background: white; margin: 20px 0; padding: 20px; border-radius: 8px; }
+        .comparison-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 15px 0; }
+        .data-card { background: #f8f9fa; padding: 15px; border-radius: 6px; }
+        .discrepancy-highlight { background: #fff3e0; padding: 10px; border-left: 4px solid #ff9800; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔄 External/Internal Data Comparison Report</h1>
+            <p><strong>Date Analyzed:</strong> 2025-08-19</p>
+            <p><strong>Generated:</strong> 2025-08-21T12:57:27.631Z</p>
+            <p><strong>Total Branches:</strong> 105</p>
+        </div>
+
+        <div class="alert alert-critical">
+            <h2>📊 Comparison Summary</h2>
+            <p><strong>Successful Comparisons:</strong> 105/105</p>
+            <p><strong>Critical Discrepancies:</strong> 63</p>
+            <p><strong>Total Discrepancy Amount:</strong> KES 7,273,466</p>
+        </div>
+
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <div class="metric-value">105</div>
+                <div class="metric-label">Total Branches</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value severity-critical">63</div>
+                <div class="metric-label">Critical Issues</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value severity-high">0</div>
+                <div class="metric-label">High Severity</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">105</div>
+                <div class="metric-label">Successful Comparisons</div>
+            </div>
+        </div>
+
+        <h2>📋 Branch Comparison Results</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Branch</th>
+                    <th>Collections (Internal/External)</th>
+                    <th>Collections Discrepancy</th>
+                    <th>Disbursements (Internal/External)</th>
+                    <th>Disbursements Discrepancy</th>
+                    <th>Max Severity</th>
+                    <th>Total Discrepancy (KES)</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                    <tr>
+                        <td><strong>MATUU</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MARIAKANI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MALINDI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>TAVETA</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MLOLONGO</strong></td>
+                        <td>0 / 79</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 11</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>187,999</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KITENGELA</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>CHANGAMWE</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KAJIADO</strong></td>
+                        <td>0 / 53</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 6</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>175,489</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KIBWEZI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KILIFI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MAKINDU</strong></td>
+                        <td>0 / 50</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 7</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>95,240</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>VOI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>LIKONI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>TALA</strong></td>
+                        <td>0 / 94</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 8</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>247,581</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MACHAKOS</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>UKUNDA</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>BISIL</strong></td>
+                        <td>0 / 35</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 3</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>132,730</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MTWAPA</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KISAUNI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>LOITOKTOK</strong></td>
+                        <td>0 / 63</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 3</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>175,695</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>RONGAI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KWALE</strong></td>
+                        <td>0 / 73</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 5</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>106,445</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>EMALI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>THIKA</strong></td>
+                        <td>0 / 33</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 7</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>90,460</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NAIVASHA</strong></td>
+                        <td>0 / 82</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 9</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>167,880</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>GILGIL</strong></td>
+                        <td>0 / 53</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 3</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>75,275</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>WOTE</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NYAHURURU</strong></td>
+                        <td>0 / 60</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 7</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>149,181</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MOLO</strong></td>
+                        <td>0 / 111</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 12</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>200,430</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NJORO</strong></td>
+                        <td>0 / 48</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 6</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>76,027</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>ELDAMA RAVINE</strong></td>
+                        <td>0 / 99</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 12</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>181,252</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KERICHO </strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>RUIRU</strong></td>
+                        <td>0 / 33</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 4</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>102,734</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KITALE</strong></td>
+                        <td>0 / 79</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 3</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>107,495</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>ELDORET</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KITUI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MWINGI</strong></td>
+                        <td>0 / 51</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 9</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>153,290</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>EMBU</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NANDI HILLS</strong></td>
+                        <td>0 / 80</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 3</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>64,937</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KABARNET</strong></td>
+                        <td>0 / 54</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 3</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>72,820</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>LITEIN </strong></td>
+                        <td>0 / 52</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 6</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>97,015</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>BOMET</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MWEA</strong></td>
+                        <td>0 / 62</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 10</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>125,140</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>CHUKA</strong></td>
+                        <td>0 / 84</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 10</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>177,427</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KACHIBORA</strong></td>
+                        <td>0 / 77</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 6</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>104,860</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>SUBUKIA</strong></td>
+                        <td>0 / 72</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 5</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>100,115</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NAROK</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NAKURU</strong></td>
+                        <td>0 / 121</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 13</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>182,573</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MERU</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NKUBU</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>RUNYENJES</strong></td>
+                        <td>0 / 83</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 16</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>335,687</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KAPSABET</strong></td>
+                        <td>0 / 71</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 7</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>144,370</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>CHOGORIA</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KAPENGURIA</strong></td>
+                        <td>0 / 69</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 8</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>143,551</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MAUA</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KERUGOYA </strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NANYUKI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KAGIO </strong></td>
+                        <td>0 / 57</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 9</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>168,800</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>RUAI</strong></td>
+                        <td>0 / 49</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 6</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>53,241</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>SAMBURU</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>Ngong </strong></td>
+                        <td>0 / 52</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 2</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>54,262</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KIMILILI</strong></td>
+                        <td>0 / 56</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 2</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>69,635</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KAKAMEGA</strong></td>
+                        <td>0 / 75</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 5</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>143,460</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KENOL </strong></td>
+                        <td>0 / 58</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 8</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>82,570</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>LUANDA</strong></td>
+                        <td>0 / 45</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 2</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>48,927</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>BUNGOMA</strong></td>
+                        <td>0 / 90</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 6</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>129,619</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MALABA</strong></td>
+                        <td>0 / 55</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 2</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>64,238</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MOMBASA</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>BAMBURI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NYERI</strong></td>
+                        <td>0 / 60</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 5</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>92,620</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>WEBUYE</strong></td>
+                        <td>0 / 64</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 8</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>102,680</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>BUSIA</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KISUMU</strong></td>
+                        <td>0 / 125</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 10</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>147,697</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>LODWAR</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KASARANI</strong></td>
+                        <td>0 / 69</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 6</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>96,975</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MPEKETONI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MIGORI</strong></td>
+                        <td>0 / 165</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 4</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>119,960</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MBALE</strong></td>
+                        <td>0 / 56</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 4</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>66,781</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KARATINA</strong></td>
+                        <td>0 / 107</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 9</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>152,695</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MURANGA</strong></td>
+                        <td>0 / 41</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 6</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>81,754</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KISII</strong></td>
+                        <td>0 / 66</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 11</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>183,333</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MUMIAS</strong></td>
+                        <td>0 / 61</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 4</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>65,574</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>ENGINEER</strong></td>
+                        <td>0 / 35</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 2</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>49,305</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MARIGAT</strong></td>
+                        <td>0 / 45</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 5</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>74,080</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>OYUGIS</strong></td>
+                        <td>0 / 97</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 6</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>78,693</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KIKUYU</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>Maralal</strong></td>
+                        <td>0 / 62</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 3</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>55,642</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KIAMBU</strong></td>
+                        <td>0 / 53</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 5</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>64,740</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>ISIBANIA</strong></td>
+                        <td>0 / 66</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 7</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>103,603</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>Ugunja</strong></td>
+                        <td>0 / 59</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>20,395</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>CHAKA</strong></td>
+                        <td>0 / 56</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 12</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>184,635</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>LIMURU</strong></td>
+                        <td>0 / 31</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 2</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>39,372</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>NJUKINI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MOI’S BRIDGE</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>BONDO</strong></td>
+                        <td>0 / 215</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 20</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>235,838</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>WUNDANYI</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>OTHAYA</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>ISIOLO</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KEHANCHA</strong></td>
+                        <td>0 / 42</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 9</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>181,555</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>HOMABAY</strong></td>
+                        <td>0 / 72</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 4</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>89,650</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>SIAYA</strong></td>
+                        <td>0 / 68</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 7</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>96,786</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>MAU NAROK</strong></td>
+                        <td>0 / 36</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 2</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>52,293</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>SOTIK</strong></td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-low">LOW</td>
+                        <td>0</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>KILGORIS</strong></td>
+                        <td>0 / 25</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 5</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>33,960</td>
+                    </tr>
+                
+                    <tr>
+                        <td><strong>RONGO</strong></td>
+                        <td>0 / 61</td>
+                        <td class="severity-critical">
+                            100.00%
+                        </td>
+                        <td>0 / 0</td>
+                        <td class="severity-low">
+                            0.00%
+                        </td>
+                        <td class="severity-critical">CRITICAL</td>
+                        <td>14,400</td>
+                    </tr>
+                
+            </tbody>
+        </table>
+
+        
+        <h2>🚨 Critical Issues Requiring Attention</h2>
+        
+            <div class="branch-section">
+                <h3>MLOLONGO - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 79 transactions, KES 75,999</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 75,999)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 11 transactions, KES 112,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 112,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KAJIADO - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 53 transactions, KES 96,489</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 96,489)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 6 transactions, KES 79,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 79,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MAKINDU - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 50 transactions, KES 55,240</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 55,240)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 7 transactions, KES 40,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 40,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>TALA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 94 transactions, KES 156,581</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 156,581)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 8 transactions, KES 91,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 91,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>BISIL - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 35 transactions, KES 52,730</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 52,730)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 3 transactions, KES 80,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 80,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>LOITOKTOK - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 63 transactions, KES 108,695</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 108,695)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 3 transactions, KES 67,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 67,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KWALE - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 73 transactions, KES 66,445</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 66,445)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 5 transactions, KES 40,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 40,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>THIKA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 33 transactions, KES 28,460</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 28,460)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 7 transactions, KES 62,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 62,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>NAIVASHA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 82 transactions, KES 99,880</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 99,880)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 9 transactions, KES 68,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 68,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>GILGIL - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 53 transactions, KES 48,275</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 48,275)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 3 transactions, KES 27,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 27,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>NYAHURURU - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 60 transactions, KES 77,181</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 77,181)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 7 transactions, KES 72,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 72,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MOLO - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 111 transactions, KES 112,430</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 112,430)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 12 transactions, KES 88,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 88,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>NJORO - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 48 transactions, KES 37,027</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 37,027)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 6 transactions, KES 39,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 39,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>ELDAMA RAVINE - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 99 transactions, KES 87,252</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 87,252)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 12 transactions, KES 94,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 94,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>RUIRU - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 33 transactions, KES 48,734</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 48,734)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 4 transactions, KES 54,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 54,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KITALE - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 79 transactions, KES 66,495</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 66,495)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 3 transactions, KES 41,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 41,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MWINGI - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 51 transactions, KES 61,290</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 61,290)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 9 transactions, KES 92,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 92,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>NANDI HILLS - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 80 transactions, KES 51,937</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 51,937)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 3 transactions, KES 13,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 13,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KABARNET - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 54 transactions, KES 52,820</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 52,820)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 3 transactions, KES 20,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 20,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>LITEIN  - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 52 transactions, KES 53,015</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 53,015)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 6 transactions, KES 44,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 44,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MWEA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 62 transactions, KES 68,140</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 68,140)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 10 transactions, KES 57,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 57,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>CHUKA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 84 transactions, KES 107,427</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 107,427)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 10 transactions, KES 70,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 70,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KACHIBORA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 77 transactions, KES 70,860</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 70,860)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 6 transactions, KES 34,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 34,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>SUBUKIA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 72 transactions, KES 74,115</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 74,115)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 5 transactions, KES 26,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 26,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>NAKURU - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 121 transactions, KES 110,573</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 110,573)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 13 transactions, KES 72,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 72,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>RUNYENJES - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 83 transactions, KES 135,687</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 135,687)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 16 transactions, KES 200,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 200,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KAPSABET - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 71 transactions, KES 78,370</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 78,370)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 7 transactions, KES 66,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 66,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KAPENGURIA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 69 transactions, KES 90,551</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 90,551)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 8 transactions, KES 53,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 53,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KAGIO  - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 57 transactions, KES 93,800</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 93,800)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 9 transactions, KES 75,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 75,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>RUAI - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 49 transactions, KES 26,241</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 26,241)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 6 transactions, KES 27,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 27,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>Ngong  - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 52 transactions, KES 44,262</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 44,262)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 2 transactions, KES 10,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 10,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KIMILILI - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 56 transactions, KES 34,635</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 34,635)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 2 transactions, KES 35,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 35,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KAKAMEGA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 75 transactions, KES 116,460</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 116,460)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 5 transactions, KES 27,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 27,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KENOL  - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 58 transactions, KES 33,570</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 33,570)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 8 transactions, KES 49,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 49,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>LUANDA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 45 transactions, KES 35,927</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 35,927)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 2 transactions, KES 13,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 13,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>BUNGOMA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 90 transactions, KES 74,619</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 74,619)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 6 transactions, KES 55,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 55,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MALABA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 55 transactions, KES 51,238</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 51,238)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 2 transactions, KES 13,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 13,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>NYERI - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 60 transactions, KES 63,620</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 63,620)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 5 transactions, KES 29,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 29,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>WEBUYE - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 64 transactions, KES 44,680</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 44,680)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 8 transactions, KES 58,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 58,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KISUMU - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 125 transactions, KES 75,697</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 75,697)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 10 transactions, KES 72,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 72,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KASARANI - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 69 transactions, KES 59,975</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 59,975)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 6 transactions, KES 37,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 37,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MIGORI - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 165 transactions, KES 84,960</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 84,960)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 4 transactions, KES 35,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 35,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MBALE - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 56 transactions, KES 45,781</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 45,781)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 4 transactions, KES 21,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 21,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KARATINA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 107 transactions, KES 102,695</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 102,695)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 9 transactions, KES 50,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 50,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MURANGA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 41 transactions, KES 46,754</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 46,754)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 6 transactions, KES 35,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 35,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KISII - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 66 transactions, KES 96,333</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 96,333)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 11 transactions, KES 87,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 87,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MUMIAS - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 61 transactions, KES 45,574</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 45,574)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 4 transactions, KES 20,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 20,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>ENGINEER - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 35 transactions, KES 34,305</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 34,305)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 2 transactions, KES 15,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 15,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MARIGAT - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 45 transactions, KES 46,080</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 46,080)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 5 transactions, KES 28,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 28,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>OYUGIS - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 97 transactions, KES 46,693</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 46,693)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 6 transactions, KES 32,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 32,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>Maralal - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 62 transactions, KES 37,642</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 37,642)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 3 transactions, KES 18,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 18,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KIAMBU - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 53 transactions, KES 25,740</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 25,740)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 5 transactions, KES 39,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 39,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>ISIBANIA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 66 transactions, KES 46,603</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 46,603)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 7 transactions, KES 57,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 57,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>Ugunja - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 59 transactions, KES 20,395</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 20,395)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 0 transactions, KES 0</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 0.00% 
+                            (KES 0)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>CHAKA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 56 transactions, KES 70,635</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 70,635)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 12 transactions, KES 114,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 114,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>LIMURU - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 31 transactions, KES 29,372</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 29,372)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 2 transactions, KES 10,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 10,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>BONDO - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 215 transactions, KES 125,838</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 125,838)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 20 transactions, KES 110,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 110,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KEHANCHA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 42 transactions, KES 83,555</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 83,555)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 9 transactions, KES 98,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 98,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>HOMABAY - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 72 transactions, KES 52,650</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 52,650)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 4 transactions, KES 37,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 37,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>SIAYA - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 68 transactions, KES 44,786</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 44,786)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 7 transactions, KES 52,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 52,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>MAU NAROK - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 36 transactions, KES 27,293</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 27,293)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 2 transactions, KES 25,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 25,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>KILGORIS - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 25 transactions, KES 13,960</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 13,960)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 5 transactions, KES 20,000</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 20,000)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="branch-section">
+                <h3>RONGO - CRITICAL DISCREPANCIES</h3>
+                <div class="comparison-grid">
+                    <div class="data-card">
+                        <h4>📊 Collections</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 61 transactions, KES 14,400</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 100.00% 
+                            (KES 14,400)
+                        </div>
+                    </div>
+                    <div class="data-card">
+                        <h4>💰 Disbursements</h4>
+                        <p><strong>Internal:</strong> 0 transactions, KES 0</p>
+                        <p><strong>External:</strong> 0 transactions, KES 0</p>
+                        <div class="discrepancy-highlight">
+                            <strong>Discrepancy:</strong> 0.00% 
+                            (KES 0)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        
+
+        <div style="margin-top: 40px; padding: 20px; background: white; border-radius: 8px;">
+            <h2>📈 Analysis Configuration</h2>
+            <p><strong>Tolerance Threshold:</strong> 1.0%</p>
+            <p><strong>Warning Threshold:</strong> 5.0%</p>
+            <p><strong>Critical Threshold:</strong> 10.0%</p>
+            <p><strong>Analysis Timestamp:</strong> 2025-08-21T12:57:27.631Z</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "dotenv": "^17.2.1"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.1",
+    "xlsx": "^0.18.5"
+  }
+}
